@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Retoolers | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Optional: Plotly for the line chart (keeps you in plain HTML/CSS/JS) -->
+  <script defer src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+  <div class="page">
+    <!-- Top bar -->
+    <header class="topbar card">
+      <div class="brand">
+        <div class="app-title">Retoolers</div>
+      </div>
+
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#process">Process</a>
+        <a href="#work">Work</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="card hero">
+      <div class="hero-left">
+        <h2>We build premium web + mobile apps exclusively on Retool</h2>
+
+        <p>
+          Retoolers is an agency focused on <strong>high-velocity delivery</strong>:
+          internal tools, customer portals, ops dashboards, and admin panels —
+          engineered for maintainability and scale.
+        </p>
+
+        <div class="md-bullets">
+          <div><strong>Why Retool works:</strong></div>
+          <ul>
+            <li>Ship in weeks, not quarters</li>
+            <li>Secure auth + permissions built-in</li>
+            <li>Fast iteration with real users</li>
+            <li>Connect to your stack (Postgres, Snowflake, REST, GraphQL)</li>
+          </ul>
+        </div>
+
+        <p class="muted">
+          <strong>Built for teams that care about quality:</strong> product, operations, finance,
+          logistics, support.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <img
+          class="hero-img"
+          src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80"
+          alt="Dark modern workspace with servers and blue lighting"
+        />
+      </div>
+    </section>
+
+    <!-- KPI row -->
+    <section class="kpi-row">
+      <div class="card kpi">
+        <div class="kpi-main">
+          <div class="kpi-value">21<span class="kpi-suffix"> days</span></div>
+          <div class="kpi-label">Time to MVP</div>
+          <div class="kpi-caption">Typical delivery window</div>
+        </div>
+        <div class="kpi-icon" title="Fast delivery" aria-label="Fast delivery">
+          <!-- simple inline icon -->
+          <span class="icon-chip">⏱</span>
+        </div>
+      </div>
+
+      <div class="card kpi">
+        <div class="kpi-main">
+          <div class="kpi-value">35<span class="kpi-suffix">%</span></div>
+          <div class="kpi-label">Cost vs. traditional build</div>
+          <div class="kpi-caption">Estimated total savings</div>
+        </div>
+        <div class="kpi-icon" title="Better ROI / lower build cost" aria-label="Better ROI / lower build cost">
+          <span class="icon-chip">$</span>
+        </div>
+      </div>
+
+      <div class="card kpi">
+        <div class="kpi-main">
+          <div class="kpi-value">3.2<span class="kpi-suffix">×</span></div>
+          <div class="kpi-label">Iteration velocity</div>
+          <div class="kpi-caption">Faster shipping cadence</div>
+        </div>
+        <div class="kpi-icon" title="Ship more, iterate faster" aria-label="Ship more, iterate faster">
+          <span class="icon-chip">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chart card -->
+    <section class="card" aria-label="Trend chart">
+      <h4>Trend: Custom app demand is accelerating</h4>
+      <p class="muted">
+        A proxy index showing how internal tools, dashboards, and portals increasingly
+        power day-to-day operations.
+      </p>
+
+      <div id="trendChart" class="chart"></div>
+      <noscript class="muted">Enable JavaScript to see the chart.</noscript>
+    </section>
+
+    <!-- Offerings table -->
+    <section class="card">
+      <h4>What we build</h4>
+      <p class="muted">
+        From discovery to launch, we deliver production-grade Retool apps with clean UX,
+        secure data access, and a smooth handoff.
+      </p>
+
+      <div class="table-wrap">
+        <table class="table" id="offeringsTable">
+          <thead>
+            <tr>
+              <th>Offering</th>
+              <th>What it is</th>
+              <th>Business impact</th>
+              <th>Typical timeline</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- populated by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="card">
+      <h4>What you get when you build with Retoolers</h4>
+      <p class="muted">
+        A premium build isn’t just UI — it’s architecture, security, performance, and a workflow
+        your team can evolve.
+      </p>
+
+      <div class="grid-3">
+        <article class="card subcard">
+          <img class="tile-img" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Code editor and modern engineering workflow" />
+          <div class="tile-body">
+            <div class="tile-title">Production-ready UX</div>
+            <div class="tile-text">Design system alignment, fast navigation, and no broken flows.</div>
+            <div class="tile-meta"><em>Great for:</em> portals, admin panels, ops tools</div>
+          </div>
+        </article>
+
+        <article class="card subcard">
+          <img class="tile-img" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80" alt="Security and infrastructure concept" />
+          <div class="tile-body">
+            <div class="tile-title">Secure data access</div>
+            <div class="tile-text">Role-based permissions, audit-friendly actions, least-privilege patterns.</div>
+            <div class="tile-meta"><em>Great for:</em> finance, ops, support</div>
+          </div>
+        </article>
+
+        <article class="card subcard">
+          <img class="tile-img" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Analytics dashboard and maintainable systems" />
+          <div class="tile-body">
+            <div class="tile-title">Maintainable architecture</div>
+            <div class="tile-text">Clean query patterns, reusable modules, and handoff docs.</div>
+            <div class="tile-meta"><em>Great for:</em> teams that iterate every week</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="card">
+      <h4>Our process (built for speed without cutting corners)</h4>
+      <p class="muted">A repeatable delivery system that turns vague requirements into a polished Retool app — fast.</p>
+
+      <div class="grid-3">
+        <article class="card subcard process">
+          <div class="step-title">1) Discover</div>
+          <div class="step-text">Map workflows, roles, data sources, and success metrics.</div>
+          <div class="tile-meta">Outputs: spec, wireframe, milestone plan</div>
+        </article>
+
+        <article class="card subcard process">
+          <div class="step-title">2) Build</div>
+          <div class="step-text">Ship in slices: screens, permissions, queries, error states.</div>
+          <div class="tile-meta">Outputs: working app, reviews, iteration loop</div>
+        </article>
+
+        <article class="card subcard process">
+          <div class="step-title">3) Launch + handoff</div>
+          <div class="step-text">Polish, performance, monitoring, and documentation.</div>
+          <div class="tile-meta">Outputs: training, runbook, iteration backlog</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="card">
+      <h4>Featured builds (examples)</h4>
+      <p class="muted">
+        These are representative patterns we ship: secure portals, ops dashboards, and internal tools that eliminate manual work.
+      </p>
+
+      <div class="grid-3">
+        <article class="card subcard">
+          <img class="tile-img" src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=1200&q=80" alt="Operations dashboard on screens" />
+          <div class="tile-body">
+            <div class="tile-title">Ops Command Center</div>
+            <div class="tile-text">Unified queue, exceptions, approvals, and audits.</div>
+            <div class="tile-meta">Impact: fewer handoffs, faster resolution</div>
+          </div>
+        </article>
+
+        <article class="card subcard">
+          <img class="tile-img" src="https://images.unsplash.com/photo-1551721434-8b94ddff0e6d?auto=format&fit=crop&w=1200&q=80" alt="Customer portal and collaboration" />
+          <div class="tile-body">
+            <div class="tile-title">Customer Portal</div>
+            <div class="tile-text">Self-serve status, uploads, billing, and support.</div>
+            <div class="tile-meta">Impact: lower support volume, happier users</div>
+          </div>
+        </article>
+
+        <article class="card subcard">
+          <img class="tile-img" src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80" alt="Business analytics and KPIs" />
+          <div class="tile-body">
+            <div class="tile-title">Revenue + KPI Dashboard</div>
+            <div class="tile-text">One source of truth with drilldowns and exports.</div>
+            <div class="tile-meta">Impact: faster decisions, cleaner reporting</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="card">
+      <h4>Why teams choose us</h4>
+      <p class="muted">Premium UX, pragmatic engineering, and a delivery cadence your stakeholders will actually trust.</p>
+
+      <div class="grid-3">
+        <article class="card subcard quote">
+          <div class="quote-text">“We went from a spreadsheet workflow to a real app in weeks — the team adopted it immediately.”</div>
+          <div class="quote-meta">— Ops Lead</div>
+        </article>
+
+        <article class="card subcard quote">
+          <div class="quote-text">“The handoff docs were the best we’ve seen — we can maintain and extend it confidently.”</div>
+          <div class="quote-meta">— Engineering Manager</div>
+        </article>
+
+        <article class="card subcard quote">
+          <div class="quote-text">“Security and permissions were handled cleanly — exactly what our compliance team needed.”</div>
+          <div class="quote-meta">— Product Owner</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="card">
+      <h4>Ready to build?</h4>
+      <p class="muted">
+        Tell us what you’re trying to ship. We’ll respond with a crisp plan: scope, milestones,
+        timeline, and an execution approach.
+      </p>
+
+      <div class="contact">
+        <div><strong>Contact:</strong> <a href="mailto:hello@retoolers.dev">hello@retoolers.dev</a></div>
+        <div><strong>Availability:</strong> taking new builds this month</div>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      © <span id="year"></span> Retoolers
+    </footer>
+  </div>
+</body>
+</html>
